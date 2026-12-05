@@ -8,7 +8,7 @@ First public release.
 
 - Dual license, MIT OR Apache-2.0. License, homepage and repository fields in the plugin manifest.
 - README rewritten for public install: what leaves your machine, credential order including a local System One server, embedding guidance.
-- `SECURITY.md`, this changelog, and a CI workflow that runs the test suite on Python 3.10 and 3.12 and validates the manifests.
+- `SECURITY.md`, this changelog, and a CI workflow that runs the test suite on Python 3.12 and validates the manifests.
 - The embedded-copy drift check is generic: `JEV_EMBEDDED_COPY`, or `set embedded_copy <path>`, names the copy; nothing is checked when neither is set.
 - Examples and tests use fictional names only. Scripts carry their executable bit again.
 

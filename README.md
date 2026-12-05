@@ -30,7 +30,7 @@ To have a project offer it automatically, add to that project's `.claude/setting
 }
 ```
 
-Requirements: Python 3.10+ on the machine. No packages to install; the scripts use the standard library only.
+Requirements: Python 3.10+ on the machine (CI runs 3.12 only). No packages to install; the scripts use the standard library only.
 
 ## Credentials
 
