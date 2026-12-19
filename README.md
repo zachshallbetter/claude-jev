@@ -8,7 +8,7 @@
 - **Prompt router** (`/jev:jev on`, off by default): Jev sizes each prompt and suggests one of the bundled `jev-haiku / jev-sonnet / jev-opus / jev-fable` helper agents.
 - **Permission gate** (`/jev:jev perms on`, off by default): auto-approves Bash commands Jev is sure are routine. A static risk list in code is the security boundary; the gate never denies, and your own deny rules still win.
 
-Claude also uses the skill without the slash command when you ask, for example, "use Jev to sort these".
+**Claude also uses the skill without the slash command when you ask, for example, "use Jev to sort these".**
 
 ## Install
 
